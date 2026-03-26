@@ -23,8 +23,10 @@ def run_pipeline(prompt: str) -> dict:
     initial_state = {
         "input_prompt": prompt,
         "current_prompt": prompt,
+        "refined_prompt": None,
         "model_url": None,
         "render_screenshot_url": None,
+        "qa_criteria": None,
         "audit_result": None,
         "correction_history": [],
         "cycle_count": 0,
